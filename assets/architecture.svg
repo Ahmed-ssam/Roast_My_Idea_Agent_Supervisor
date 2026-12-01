@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-label="Supervisor architecture: the supervisor sends the idea to market, critic, feasibility and customer agents, collects their reports and writes a verdict.">
+<title>Supervisor architecture: the supervisor sends the idea to market, critic, feasibility and customer agents, collects their reports and writes a verdict.</title>
+<style>
+
+.flow { animation: dash 1.6s linear infinite; }
+@keyframes dash { to { stroke-dashoffset: -28; } }
+.node { animation: breathe 4s ease-in-out infinite; }
+@keyframes breathe { 0%,100% { opacity: 1; } 50% { opacity: .82; } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="3" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter></defs>
+<rect width="1200" height="470" rx="20" fill="#160B08"/>
+<text x="40" y="46.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#FF7A1A" text-anchor="start">SUPERVISOR ROUTING</text>
+<text x="40" y="70.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#D9B8A0" text-anchor="start">The supervisor owns the conversation: it delegates to one specialist at a time and collects every report.</text>
+<g class="node">
+  <rect x="40" y="200" width="160" height="70" rx="14" fill="#22120D" stroke="#D9B8A0" stroke-width="2"/>
+  <text x="120.0" y="237.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFF4E6">Your idea</text>
+  <text x="120.0" y="261.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#D9B8A0">one paragraph</text>
+</g>
+<g class="node">
+  <rect x="300" y="190" width="190" height="90" rx="14" fill="#22120D" stroke="#FF7A1A" stroke-width="2"/>
+  <text x="395.0" y="237.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFF4E6">Supervisor</text>
+  <text x="395.0" y="261.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#D9B8A0">routes + synthesizes</text>
+</g>
+<g class="node">
+  <rect x="990" y="190" width="170" height="90" rx="14" fill="#22120D" stroke="#FF3D2E" stroke-width="2"/>
+  <text x="1075.0" y="237.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFF4E6">Verdict</text>
+  <text x="1075.0" y="261.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#D9B8A0">score · risks · fixes</text>
+</g>
+<g class="node">
+  <rect x="640" y="78" width="220" height="64" rx="14" fill="#22120D" stroke="#FFC93C" stroke-width="2"/>
+  <text x="750.0" y="112.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFF4E6">Market analyst</text>
+  <text x="750.0" y="136.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#D9B8A0">market &amp; rivals</text>
+</g>
+<g class="node">
+  <rect x="640" y="163" width="220" height="64" rx="14" fill="#22120D" stroke="#FF3D2E" stroke-width="2"/>
+  <text x="750.0" y="197.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFF4E6">Idea critic</text>
+  <text x="750.0" y="221.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#D9B8A0">weak spots</text>
+</g>
+<g class="node">
+  <rect x="640" y="248" width="220" height="64" rx="14" fill="#22120D" stroke="#FF7A1A" stroke-width="2"/>
+  <text x="750.0" y="282.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFF4E6">Feasibility expert</text>
+  <text x="750.0" y="306.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#D9B8A0">MVP &amp; tech risk</text>
+</g>
+<g class="node">
+  <rect x="640" y="333" width="220" height="64" rx="14" fill="#22120D" stroke="#FF9F68" stroke-width="2"/>
+  <text x="750.0" y="367.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFF4E6">Customer expert</text>
+  <text x="750.0" y="391.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#D9B8A0">pain &amp; objections</text>
+</g>
+<path id="in" d="M200 235 L300 235" fill="none" stroke="#D9B8A0" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="go0" d="M490 205 C565 205 565 110 640 110" fill="none" stroke="#FFC93C" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="go1" d="M490 225 C565 225 565 195 640 195" fill="none" stroke="#FF3D2E" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="go2" d="M490 245 C565 245 565 280 640 280" fill="none" stroke="#FF7A1A" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="go3" d="M490 265 C565 265 565 365 640 365" fill="none" stroke="#FF9F68" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="out" d="M395 280 V408 Q395 420 407 420 H1063 Q1075 420 1075 408 V280" fill="none" stroke="#FF7A1A" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<text x="735" y="448.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#D9B8A0" text-anchor="middle">after all four reports: verdict, 1–10 score, biggest risks, 3 prioritized improvements</text>
+<circle r="5" fill="#FFF4E6" filter="url(#glow)"><animateMotion dur="1.6s" begin="0s" repeatCount="indefinite"><mpath href="#in" xlink:href="#in"/></animateMotion></circle>
+<circle r="4.5" fill="#FFC93C" filter="url(#glow)"><animateMotion dur="2.4s" begin="0.0s" repeatCount="indefinite"><mpath href="#go0" xlink:href="#go0"/></animateMotion></circle>
+<circle r="4.5" fill="#FFC93C" filter="url(#glow)"><animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#go0" xlink:href="#go0"/></animateMotion></circle>
+<circle r="4.5" fill="#FF3D2E" filter="url(#glow)"><animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite"><mpath href="#go1" xlink:href="#go1"/></animateMotion></circle>
+<circle r="4.5" fill="#FF3D2E" filter="url(#glow)"><animateMotion dur="2.4s" begin="-1.7999999999999998s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#go1" xlink:href="#go1"/></animateMotion></circle>
+<circle r="4.5" fill="#FF7A1A" filter="url(#glow)"><animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite"><mpath href="#go2" xlink:href="#go2"/></animateMotion></circle>
+<circle r="4.5" fill="#FF7A1A" filter="url(#glow)"><animateMotion dur="2.4s" begin="-2.4s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#go2" xlink:href="#go2"/></animateMotion></circle>
+<circle r="4.5" fill="#FF9F68" filter="url(#glow)"><animateMotion dur="2.4s" begin="-1.7999999999999998s" repeatCount="indefinite"><mpath href="#go3" xlink:href="#go3"/></animateMotion></circle>
+<circle r="4.5" fill="#FF9F68" filter="url(#glow)"><animateMotion dur="2.4s" begin="-3.0s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#go3" xlink:href="#go3"/></animateMotion></circle>
+<circle r="5" fill="#FF7A1A" filter="url(#glow)"><animateMotion dur="4.5s" begin="0s" repeatCount="indefinite"><mpath href="#out" xlink:href="#out"/></animateMotion></circle>
+</svg>

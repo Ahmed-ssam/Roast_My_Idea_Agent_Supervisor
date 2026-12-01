@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Candid roast, four specialists, supervisor pattern, scored verdict, no invented facts, no API key">
+<title>Candid roast, four specialists, supervisor pattern, scored verdict, no invented facts, no API key</title>
+<style>
+
+.card { opacity: 0; animation: rise .7s cubic-bezier(.2,.8,.2,1) forwards; }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+.ico { animation: pulse 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.12); } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="3" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter></defs>
+<g class="card" style="animation-delay:0.00s">
+  <rect x="2" y="6" width="372" height="168" rx="18" fill="#22120D" stroke="#FF7A1A" stroke-opacity=".45" stroke-width="1.5"/>
+  <rect x="2" y="28" width="4" height="40" rx="2" fill="#FF7A1A"/>
+  <g transform="translate(52,50)"><g class="ico" style="animation-delay:0.0s"><path d="M0 -16 C8 -6 12 0 10 7 C8 13 4 16 0 16 C-4 16 -8 13 -10 7 C-12 0 -6 -4 -4 -10 C-2 -4 2 -4 0 -16 Z" fill="#FF7A1A"/></g></g>
+  <text x="88" y="58" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFF4E6">Candid roast</text>
+  <text x="30" y="106.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#D9B8A0" text-anchor="start">Sharp critique that stays</text>
+<text x="30" y="129.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#D9B8A0" text-anchor="start">constructive and specific.</text>
+</g>
+<g class="card" style="animation-delay:0.15s">
+  <rect x="413" y="6" width="372" height="168" rx="18" fill="#22120D" stroke="#FFC93C" stroke-opacity=".45" stroke-width="1.5"/>
+  <rect x="413" y="28" width="4" height="40" rx="2" fill="#FFC93C"/>
+  <g transform="translate(463,50)"><g class="ico" style="animation-delay:0.4s"><circle cx="-11" cy="8" r="5" fill="#FFC93C"/><circle cx="11" cy="8" r="5" fill="#FFC93C"/><circle cx="0" cy="-11" r="5" fill="#FFC93C"/><path d="M-11 8 L0 -11 L11 8 Z" fill="none" stroke="#FFC93C" stroke-width="2.5"/></g></g>
+  <text x="499" y="58" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFF4E6">Four specialists</text>
+  <text x="441" y="106.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#D9B8A0" text-anchor="start">Market, critic, feasibility and</text>
+<text x="441" y="129.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#D9B8A0" text-anchor="start">customer perspectives.</text>
+</g>
+<g class="card" style="animation-delay:0.30s">
+  <rect x="824" y="6" width="372" height="168" rx="18" fill="#22120D" stroke="#FF3D2E" stroke-opacity=".45" stroke-width="1.5"/>
+  <rect x="824" y="28" width="4" height="40" rx="2" fill="#FF3D2E"/>
+  <g transform="translate(874,50)"><g class="ico" style="animation-delay:0.8s"><path d="M-12 -2 A12 12 0 0 1 10 -7" fill="none" stroke="#FF3D2E" stroke-width="4"/><path d="M12 2 A12 12 0 0 1 -10 7" fill="none" stroke="#FF3D2E" stroke-width="4"/><path d="M10 -14 L11 -6 L3 -5 Z M-10 14 L-11 6 L-3 5 Z" fill="#FF3D2E"/></g></g>
+  <text x="910" y="58" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFF4E6">Supervisor pattern</text>
+  <text x="852" y="106.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#D9B8A0" text-anchor="start">One agent routes the work and</text>
+<text x="852" y="129.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#D9B8A0" text-anchor="start">merges every report.</text>
+</g>
+<g class="card" style="animation-delay:0.45s">
+  <rect x="2" y="204" width="372" height="168" rx="18" fill="#22120D" stroke="#FF9F68" stroke-opacity=".45" stroke-width="1.5"/>
+  <rect x="2" y="226" width="4" height="40" rx="2" fill="#FF9F68"/>
+  <g transform="translate(52,248)"><g class="ico" style="animation-delay:1.2s"><rect x="-14" y="2" width="7" height="12" fill="#FF9F68"/><rect x="-3.5" y="-6" width="7" height="20" fill="#FF9F68"/><rect x="7" y="-14" width="7" height="28" fill="#FF9F68"/></g></g>
+  <text x="88" y="256" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFF4E6">Scored verdict</text>
+  <text x="30" y="304.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#D9B8A0" text-anchor="start">A 1–10 score, the biggest risks</text>
+<text x="30" y="327.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#D9B8A0" text-anchor="start">and 3 prioritized fixes.</text>
+</g>
+<g class="card" style="animation-delay:0.60s">
+  <rect x="413" y="204" width="372" height="168" rx="18" fill="#22120D" stroke="#F8D57E" stroke-opacity=".45" stroke-width="1.5"/>
+  <rect x="413" y="226" width="4" height="40" rx="2" fill="#F8D57E"/>
+  <g transform="translate(463,248)"><g class="ico" style="animation-delay:1.6s"><circle cx="0" cy="0" r="15" fill="none" stroke="#F8D57E" stroke-width="3.5"/><path d="M-7 0 L-2 6 L8 -6" stroke="#F8D57E" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <text x="499" y="256" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFF4E6">No invented facts</text>
+  <text x="441" y="304.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#D9B8A0" text-anchor="start">Agents label assumptions and never</text>
+<text x="441" y="327.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#D9B8A0" text-anchor="start">fake stats or interviews.</text>
+</g>
+<g class="card" style="animation-delay:0.75s">
+  <rect x="824" y="204" width="372" height="168" rx="18" fill="#22120D" stroke="#FF6B6B" stroke-opacity=".45" stroke-width="1.5"/>
+  <rect x="824" y="226" width="4" height="40" rx="2" fill="#FF6B6B"/>
+  <g transform="translate(874,248)"><g class="ico" style="animation-delay:2.0s"><rect x="-12" y="-3" width="24" height="18" rx="3" fill="#FF6B6B"/><path d="M-7 -3 V-8 A7 7 0 0 1 7 -8 V-3" fill="none" stroke="#FF6B6B" stroke-width="4"/></g></g>
+  <text x="910" y="256" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFF4E6">No API key</text>
+  <text x="852" y="304.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#D9B8A0" text-anchor="start">llama3.2 runs locally through</text>
+<text x="852" y="327.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#D9B8A0" text-anchor="start">Ollama in Colab.</text>
+</g>
+</svg>
