@@ -113,12 +113,7 @@ The last cell prints the full message trace, so you can watch the supervisor han
 | Multi-agent pattern | [`langgraph-supervisor`](https://github.com/langchain-ai/langgraph-supervisor-py) `create_supervisor` with inline agent names |
 | LLM wrapper | `langchain-ollama` `ChatOllama` |
 
-## Limitations
 
-- The review comes from what the model already knows. It is **not live market research** or fact-checking.
-- Results vary between runs. A larger model or tighter prompts give more consistent verdicts.
-- Small local models sometimes skip a specialist. Check the message trace if a perspective is missing.
-- Possible extensions: a web-search specialist, exporting the report, or a simple Streamlit UI.
 
 ## Project structure
 
